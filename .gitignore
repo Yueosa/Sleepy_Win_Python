@@ -1,0 +1,17 @@
+# 项目特定文件
+*.ini
+test.py
+mirror.log
+*.spec
+
+# Python
+__pycache__/
+
+# 虚拟环境
+Sleepy/
+
+# IDE
+.vscode/
+
+# 构建输出
+build/
